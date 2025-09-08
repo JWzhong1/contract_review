@@ -1,0 +1,18 @@
+# filepath: ./.gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Celery
+celerybeat-schedule
+
+# Data & Logs
+data/uploads/
+data/cache/review_results
+logs/
+*.log
+
+# IDE
+.vscode/

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  contract-review-app:
+    build: .
+    image: contract_review_app:latest
+    container_name: contract_review
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: always

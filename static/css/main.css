@@ -1,0 +1,153 @@
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+.file-link {
+    text-decoration: none;
+    display: block;
+    padding: 6px 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.file-link:hover {
+    background-color: #f8f9fa;
+}
+
+#review-results {
+    margin-top: 30px;
+}
+
+.issue-item {
+    border-left: 4px solid #dc3545;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.issue-item h6 {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.compliant-item {
+    border-left: 4px solid #198754;
+    padding-left: 15px;
+    margin-bottom: 10px;
+}
+
+pre {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.risk-high {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.risk-medium {
+    color: #fd7e14;
+    font-weight: bold;
+}
+
+.risk-low {
+    color: #0dcaf0;
+    font-weight: bold;
+}
+
+/* Markdown 样式 */
+.markdown-body h1 {
+    font-size: 1.8rem;
+    border-bottom: 1px solid #eaecef;
+    padding-bottom: 0.3em;
+    margin-bottom: 16px;
+}
+
+.markdown-body h2 {
+    font-size: 1.5rem;
+    border-bottom: 1px solid #eaecef;
+    padding-bottom: 0.3em;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.markdown-body h3 {
+    font-size: 1.25rem;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.markdown-body blockquote {
+    padding: 0 1em;
+    color: #6c757d;
+    border-left: 0.25em solid #dfe2e5;
+    margin-bottom: 16px;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+    padding-left: 2em;
+    margin-bottom: 16px;
+}
+
+.markdown-body code {
+    padding: 0.2em 0.4em;
+    background-color: rgba(27,31,35,0.05);
+    border-radius: 3px;
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 85%;
+}
+
+.markdown-body pre > code {
+    padding: 0;
+    border-radius: 0;
+    word-break: normal;
+    white-space: pre;
+}
+
+.markdown-body table {
+    display: block;
+    width: 100%;
+    overflow: auto;
+    border-spacing: 0;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+.markdown-body table tr {
+    background-color: #fff;
+    border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table th,
+.markdown-body table td {
+    padding: 6px 13px;
+    border: 1px solid #dfe2e5;
+}
+
+.markdown-body table tr:nth-child(2n) {
+    background-color: #f6f8fa;
+}
+
+.template-scroll-list {
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: #bbb #f8f9fa;
+}
+.template-scroll-list::-webkit-scrollbar {
+    height: 8px;
+}
+.template-scroll-list::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 4px;
+}
+.template-scroll-list::-webkit-scrollbar-track {
+    background: #f8f9fa;
+}

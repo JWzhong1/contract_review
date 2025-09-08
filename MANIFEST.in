@@ -1,0 +1,3 @@
+graft app/services
+graft static
+include README.md
